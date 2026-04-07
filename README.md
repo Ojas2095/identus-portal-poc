@@ -1,73 +1,20 @@
-# React + TypeScript + Vite
+# 🚀 Hyperledger Identus - Identity Portal PoC
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**Live Demo**: [Click here to view the live dynamic prototype](https://Ojas2095.github.io/identus-portal-poc/)
 
-Currently, two official plugins are available:
+This repository is a Proof-of-Concept built for the **LFX Mentorship (Summer 2026)** application targeting the Hyperledger Identus Identity Portal project. 
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## ⚡ Overview
+I have engineered this application to demonstrate structural mastery over the exact tech stack required by the mentorship:
+- **React 18 & TypeScript (Strict)**: Strong typing across all components.
+- **Vite**: Blazing fast build tooling and HMR capabilities.
+- **Redux Toolkit**: Production-grade state management. 
+- **Tailwind CSS v4**: A highly scalable design system (avoiding monolithic UI kits).
 
-## React Compiler
+## 🛠️ Architecture Mock
+This PoC currently implements an interactive **Redux Provider State**. By clicking "Connect Cloud Agent", the frontend actively dispatches lifecycle actions (`idle` -> `connecting`), simulates an `@hyperledger/identus-sdk` promise resolution, and injects a mock JSON-LD `VerifiableCredential` into the Redux Store, which the UI automatically decodes and renders. 
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
-
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
-
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
-
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+## 👨‍💻 Applicant Details
+- **Name:** Ojas
+- **Profile:** Full-Stack Engineer / Startup Founder (NaviiGO)
+- **Status:** Actively seeking the Summer 2026 Mentorship. Ready to integrate standard SSI libraries, Cardano Wallet (`@meshsdk`), and the Identus Edge Agent environments.
